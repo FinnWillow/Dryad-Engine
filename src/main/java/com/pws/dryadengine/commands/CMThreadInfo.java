@@ -1,4 +1,5 @@
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 package com.pws.dryadengine.commands;
 
 import java.lang.management.ManagementFactory;
@@ -238,6 +239,8 @@ public class CMThreadInfo extends Command {
     }
 }
 =======
+=======
+>>>>>>> Stashed changes
 package com.pws.dryadengine.commands;
 
 import java.lang.management.ManagementFactory;
@@ -481,4 +484,7 @@ public class CMThreadInfo extends Command {
         Debug.println("------------------------------");
     }
 }
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes

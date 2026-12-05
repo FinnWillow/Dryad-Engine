@@ -1,4 +1,5 @@
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
 package com.pws.dryadengine.commands;
 
 import java.io.File;
@@ -203,6 +204,8 @@ public class CMFile extends Command {
   }
 }
 =======
+=======
+>>>>>>> Stashed changes
 package com.pws.dryadengine.commands;
 
 import java.io.File;
@@ -406,4 +409,7 @@ public class CMFile extends Command {
         "FOSS (Temporary)");
   }
 }
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
